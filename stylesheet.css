@@ -74,6 +74,30 @@ a:hover {
   text-decoration: none;
 }
 
+.intro-copy {
+  width: 70%;
+  padding: 2.5%;
+  vertical-align: middle;
+}
+
+.profile-photo-cell {
+  width: 30%;
+  max-width: 30%;
+  padding: 2.5%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.profile-photo {
+  display: block;
+  width: 80%;
+  max-width: 80%;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
 .social-links {
   display: flex;
   justify-content: center;
@@ -154,11 +178,42 @@ h2 {
   margin-bottom: 2px;
 }
 
+.publication-venue {
+  display: inline-block;
+  font-style: italic;
+  color: #555;
+  margin-top: 1px;
+}
+
 .name {
   padding-top: 20px;
   margin: 0;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
+}
+
+@media (max-width: 640px) {
+  .intro-copy,
+  .profile-photo-cell {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .intro-copy {
+    padding: 2.5% 20px;
+  }
+
+  .profile-photo-cell {
+    padding: 8px 20px 18px;
+  }
+
+  .profile-photo {
+    width: 132px;
+    margin-top: 4px;
+  }
 }
 
 .one {
