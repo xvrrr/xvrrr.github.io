@@ -13,15 +13,16 @@
     <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
       <tr style="padding:0px">
         <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td class="intro-copy">
-                <p class="name" style="text-align: center;">
+          <header class="profile-header">
+              <div class="intro-copy">
+                <h1 class="name">
                   Lingxuan (Xavier) Huang
+                </h1>
+                <p class="research-tagline">Building Autonomous Agents.</p>
+                <p>I am a Ph.D. student at The University of Hong Kong, advised by Prof. <a href="https://scholar.google.com/citations?user=Zkv9FqwAAAAJ&hl=en">Chao Huang</a>.</p>
+                <p>I obtained my Master's degree from The University of Hong Kong and worked closely with Prof. <a href="https://scholar.google.com/citations?user=fDDjoUEAAAAJ&hl=zh-CN">Lianghao Xia</a>.
                 </p>
-                <p>I am a Ph.D. student at The University of Hong Kong, advised by Prof. <a href="https://scholar.google.com/citations?user=Zkv9FqwAAAAJ&hl=en">Chao Huang</a>. I obtained my Master's degree from The University of Hong Kong and worked closely with Prof. <a href="https://scholar.google.com/citations?user=fDDjoUEAAAAJ&hl=zh-CN">Lianghao Xia</a>. My research focuses on Autonomous Agents.
-                </p>
-                <p class="social-links" style="text-align:center">
+                <p class="social-links">
                   <a class="social-icon" href="mailto:huanglingxuan0829@gmail.com" aria-label="Email" title="Email">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                       <rect width="20" height="16" x="2" y="4" rx="2"></rect>
@@ -29,10 +30,8 @@
                     </svg>
                   </a>
                   <a class="social-icon" href="https://scholar.google.com/citations?user=kzgoBD8AAAAJ&hl=en" aria-label="Google Scholar" title="Google Scholar">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M21.42 10.92a1 1 0 0 0-.02-1.84l-8.57-3.9a2 2 0 0 0-1.66 0l-8.57 3.9a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"></path>
-                      <path d="M22 10v6"></path>
-                      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                    <svg class="scholar-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548-1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path>
                     </svg>
                   </a>
                   <a class="social-icon" href="https://github.com/xvrrr" aria-label="GitHub" title="GitHub">
@@ -46,12 +45,11 @@
                     </svg>
                   </a>
                 </p>
-              </td>
-              <td class="profile-photo-cell">
+              </div>
+              <div class="profile-photo-cell">
                 <a href="images/PROFILE.jpg"><img alt="profile photo" src="images/PROFILE.jpg" class="profile-photo hoverZoomLink"></a>
-              </td>
-            </tr>
-          </tbody></table>
+              </div>
+          </header>
 
 
 
@@ -62,17 +60,19 @@
               <tr>
                 <td style="padding:20px; width:100%; vertical-align:middle">
                   <h2>News</h2>
-                  <p>
-                    <span style="font-weight: bold; color: #0366d6;">2025.10</span>
+                  <p class="news-item">
+                    <span class="news-date">2025.10</span>
+                    <span>
                     We release <a href="https://github.com/HKUDS/ViMax">ViMax</a> 
                     "Agentic Video Generation". 
-                    <img src="https://img.shields.io/github/stars/hkuds/vimax?style=social" alt="GitHub stars" style="vertical-align: middle; margin-left: 5px; margin-right: 5px;">
+                    </span>
                   </p>
-                  <p>
-                    <span style="font-weight: bold; color: #0366d6;">2025.07</span> 
+                  <p class="news-item">
+                    <span class="news-date">2025.07</span>
+                    <span>
                     We release <a href="https://github.com/HKUDS/VideoAgent">VideoAgent</a> 
                     "Agentic Framework for Video Understanding, Editing, and Remaking". 
-                    <img src="https://img.shields.io/github/stars/hkuds/videoagent?style=social" alt="GitHub stars" style="vertical-align: middle; margin-left: 5px; margin-right: 5px;">
+                    </span>
                   </p>
                 </td>
               </tr>
@@ -88,40 +88,60 @@
             <tr>
               <td style="padding:20px;width:100%;vertical-align:middle">
                 <h2>Selected Publications</h2>
-                <p style="font-size: small; margin-bottom: 15px;">
+                <p class="contribution-note">
                   <sup>*</sup> Equal contribution
                 </p>
                 
-                <ul style="padding-left: 20px; list-style-type: disc;">
+                <ul class="publication-list">
                   <!-- Paper 1: ViMax -->
-                  <li style="margin-bottom: 20px;">
-                    <span class="publication-title">“ViMax: Agentic Video Generation”</span>
-                    <br>
+                  <li>
+                    <div class="publication-content">
+                    <h3 class="publication-title">ViMax: Agentic Video Generation</h3>
+                    <p class="publication-authors">
                     <strong>L. Huang</strong><sup>*</sup>, S. He<sup>*</sup>, H. Zhou<sup>*</sup>, Y. Huang, S. Wu, L. Xia, C. Huang
-                    <br>
-                    <a href="https://github.com/HKUDS/ViMax">[code]</a>
-                    <a href="https://arxiv.org/abs/2606.07649">[pdf]</a>
+                    </p>
+                    <p class="publication-description">An agentic video creation framework that brings scriptwriting, storyboarding, and video generation into one workflow.</p>
+                    <div class="publication-links">
+                      <a href="https://github.com/HKUDS/ViMax">code</a>
+                      <a href="https://arxiv.org/abs/2606.07649">pdf</a>
+                      <a class="publication-stars" href="https://github.com/HKUDS/ViMax/stargazers" aria-label="ViMax GitHub stars" data-repo="HKUDS/ViMax" title="GitHub stars">
+                        <span class="star-symbol" aria-hidden="true">&#9734;</span><span class="star-count">stars</span>
+                      </a>
+                    </div>
+                    </div>
                   </li>
 
                   <!-- Paper 2: Deep Research Agent -->
-                  <li style="margin-bottom: 20px;">
-                    <span class="publication-title">“Why Your Deep Research Agent Fails? On Hallucination Evaluation in Full Research Trajectory”</span>
-                    <br>
+                  <li>
+                    <div class="publication-content">
+                    <h3 class="publication-title">Why Your Deep Research Agent Fails? On Hallucination Evaluation in Full Research Trajectory</h3>
+                    <p class="publication-authors">
                     Y. Zhan, T. Fan, <strong>L. Huang</strong>, Z. Guo, C. Huang
-                    <br>
-                    <a href="https://arxiv.org/abs/2601.22984">[pdf]</a>
+                    </p>
+                    <p class="publication-description">Evaluating hallucinations throughout the plan-search-summarize process with the PING taxonomy and DeepHalluBench.</p>
+                    <div class="publication-links">
+                      <a href="https://arxiv.org/abs/2601.22984">pdf</a>
+                    </div>
+                    </div>
                   </li>
 
                   <!-- Paper 3: VideoAgent -->
-                  <li style="margin-bottom: 20px;">
-                    <span class="publication-title">“VideoAgent: All-in-One Agentic Framework for Video Understanding, Editing, and Remaking”</span>
-                    <br>
+                  <li>
+                    <div class="publication-content">
+                    <p class="publication-venue">EMNLP 2026</p>
+                    <h3 class="publication-title">VideoAgent: All-in-One Agentic Framework for Video Understanding, Editing, and Remaking</h3>
+                    <p class="publication-authors">
                     H. Zhou<sup>*</sup>, <strong>L. Huang</strong><sup>*</sup>, S. Wu, L. Xia, C. Huang
-                    <br>
-                    <span class="publication-venue">EMNLP 2026</span>
-                    <br>
-                    <a href="https://github.com/HKUDS/VideoAgent">[code]</a>
-                    <a href="https://arxiv.org/abs/2606.23327">[pdf]</a>
+                    </p>
+                    <p class="publication-description">A unified agentic framework for understanding, editing, and remaking videos through natural-language requests.</p>
+                    <div class="publication-links">
+                      <a href="https://github.com/HKUDS/VideoAgent">code</a>
+                      <a href="https://arxiv.org/abs/2606.23327">pdf</a>
+                      <a class="publication-stars" href="https://github.com/HKUDS/VideoAgent/stargazers" aria-label="VideoAgent GitHub stars" data-repo="HKUDS/VideoAgent" title="GitHub stars">
+                        <span class="star-symbol" aria-hidden="true">&#9734;</span><span class="star-count">stars</span>
+                      </a>
+                    </div>
+                    </div>
                   </li>
                 </ul>
               </td>
@@ -131,5 +151,24 @@
         </td>
       </tr>
     </tbody></table>
+    <script>
+      document.querySelectorAll('.publication-stars').forEach(async (link) => {
+        try {
+          const response = await fetch('https://api.github.com/repos/' + link.dataset.repo);
+          if (!response.ok) return;
+          const repository = await response.json();
+          const count = repository.stargazers_count;
+          if (!Number.isSafeInteger(count) || count < 0) return;
+          link.querySelector('.star-count').textContent = new Intl.NumberFormat('en', {
+            notation: 'compact', maximumFractionDigits: 1
+          }).format(count);
+          const label = link.dataset.repo + ': ' + count.toLocaleString('en') + ' GitHub stars';
+          link.setAttribute('aria-label', label);
+          link.title = label;
+        } catch {
+          // Keep a usable stars link when GitHub is unavailable or rate-limited.
+        }
+      });
+    </script>
   </body>
 </html>
