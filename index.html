@@ -98,15 +98,15 @@
                     <div class="publication-content">
                     <h3 class="publication-title">ViMax: Agentic Video Generation</h3>
                     <p class="publication-authors">
-                    <strong>L. Huang</strong><sup>*</sup>, S. He<sup>*</sup>, H. Zhou<sup>*</sup>, Y. Huang, S. Wu, L. Xia, C. Huang
+                    <strong>L. Huang</strong><sup>*</sup>, S. He<sup>*</sup>, H. Zhou<sup>*</sup>, L. Nie, L. Xia, C. Huang
                     </p>
                     <p class="publication-description">An agentic video creation framework that brings scriptwriting, storyboarding, and video generation into one workflow.</p>
                     <div class="publication-links">
                       <a href="https://github.com/HKUDS/ViMax">code</a>
                       <a href="https://arxiv.org/abs/2606.07649">pdf</a>
-                      <a class="publication-stars" href="https://github.com/HKUDS/ViMax/stargazers" aria-label="ViMax GitHub stars" data-repo="HKUDS/ViMax" title="GitHub stars">
-                        <span class="star-symbol" aria-hidden="true">&#9734;</span><span class="star-count">stars</span>
-                      </a>
+                      <span class="publication-stars" role="img" aria-label="ViMax GitHub stars" data-repo="HKUDS/ViMax" title="GitHub stars">
+                        <span class="star-symbol" aria-hidden="true">&#9733;</span><span class="star-count">stars</span>
+                      </span>
                     </div>
                     </div>
                   </li>
@@ -129,17 +129,17 @@
                   <li>
                     <div class="publication-content">
                     <p class="publication-venue">EMNLP 2026</p>
-                    <h3 class="publication-title">VideoAgent: All-in-One Agentic Framework for Video Understanding, Editing, and Remaking</h3>
+                    <h3 class="publication-title">VideoAgent: All-in-One Framework for Video Understanding and Editing</h3>
                     <p class="publication-authors">
-                    H. Zhou<sup>*</sup>, <strong>L. Huang</strong><sup>*</sup>, S. Wu, L. Xia, C. Huang
+                    H. Zhou<sup>*</sup>, <strong>L. Huang</strong><sup>*</sup>, J. Wang, B. Zhou, S. Wu, L. Xia, C. Huang
                     </p>
                     <p class="publication-description">A unified agentic framework for understanding, editing, and remaking videos through natural-language requests.</p>
                     <div class="publication-links">
                       <a href="https://github.com/HKUDS/VideoAgent">code</a>
                       <a href="https://arxiv.org/abs/2606.23327">pdf</a>
-                      <a class="publication-stars" href="https://github.com/HKUDS/VideoAgent/stargazers" aria-label="VideoAgent GitHub stars" data-repo="HKUDS/VideoAgent" title="GitHub stars">
-                        <span class="star-symbol" aria-hidden="true">&#9734;</span><span class="star-count">stars</span>
-                      </a>
+                      <span class="publication-stars" role="img" aria-label="VideoAgent GitHub stars" data-repo="HKUDS/VideoAgent" title="GitHub stars">
+                        <span class="star-symbol" aria-hidden="true">&#9733;</span><span class="star-count">stars</span>
+                      </span>
                     </div>
                     </div>
                   </li>
@@ -152,21 +152,21 @@
       </tr>
     </tbody></table>
     <script>
-      document.querySelectorAll('.publication-stars').forEach(async (link) => {
+      document.querySelectorAll('.publication-stars').forEach(async (indicator) => {
         try {
-          const response = await fetch('https://api.github.com/repos/' + link.dataset.repo);
+          const response = await fetch('https://api.github.com/repos/' + indicator.dataset.repo);
           if (!response.ok) return;
           const repository = await response.json();
           const count = repository.stargazers_count;
           if (!Number.isSafeInteger(count) || count < 0) return;
-          link.querySelector('.star-count').textContent = new Intl.NumberFormat('en', {
+          indicator.querySelector('.star-count').textContent = new Intl.NumberFormat('en', {
             notation: 'compact', maximumFractionDigits: 1
           }).format(count);
-          const label = link.dataset.repo + ': ' + count.toLocaleString('en') + ' GitHub stars';
-          link.setAttribute('aria-label', label);
-          link.title = label;
+          const label = indicator.dataset.repo + ': ' + count.toLocaleString('en') + ' GitHub stars';
+          indicator.setAttribute('aria-label', label);
+          indicator.title = label;
         } catch {
-          // Keep a usable stars link when GitHub is unavailable or rate-limited.
+          // Retain the label when GitHub is unavailable or rate-limited.
         }
       });
     </script>

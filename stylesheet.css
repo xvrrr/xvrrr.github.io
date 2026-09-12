@@ -278,6 +278,11 @@ h2 {
 }
 
 .publication-stars {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  font-size: 12px;
+  cursor: default;
   margin-left: 2px;
   gap: 5px;
   color: #62676c;
@@ -286,7 +291,7 @@ h2 {
 
 .star-symbol {
   font-family: Arial, sans-serif;
-  font-size: 20px;
+  font-size: 13px;
   line-height: 1;
 }
 
