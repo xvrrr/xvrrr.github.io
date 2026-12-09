@@ -79,7 +79,42 @@ a:hover {
   grid-template-columns: minmax(0, 1fr) 120px;
   gap: 36px;
   align-items: start;
-  padding: 40px 20px 26px;
+  padding: 24px 20px 26px;
+}
+
+.site-nav {
+  box-sizing: border-box;
+  display: flex;
+  gap: 22px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 18px 20px 0;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  border-bottom: 1px solid transparent;
+  color: #62676c;
+  font-weight: 700;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a[aria-current="page"] {
+  color: #202124;
+}
+
+.site-nav a[aria-current="page"] {
+  border-bottom-color: currentColor;
+}
+
+.blog-page {
+  box-sizing: border-box;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 20px 26px;
 }
 
 .intro-copy {
@@ -96,6 +131,10 @@ a:hover {
   margin: 10px 0 22px;
   color: #62676c;
   line-height: 1.5;
+}
+
+.profile-email {
+  overflow-wrap: anywhere;
 }
 
 .news-item {
@@ -133,7 +172,7 @@ a:hover {
   justify-content: flex-start;
   align-items: center;
   gap: 10px;
-  margin: 18px 0 0 -7px;
+  margin: 8px 0 0 -7px;
 }
 
 .social-icon {
@@ -159,18 +198,7 @@ a:hover {
 .social-icon svg {
   width: 18px;
   height: 18px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.social-icon .scholar-icon,
-.social-icon:nth-child(3) svg,
-.social-icon:nth-child(4) svg {
   fill: currentColor;
-  stroke: none;
 }
 
 body,
@@ -192,7 +220,8 @@ strong {
 
 h2 {
   margin: 0;
-  font-weight: normal;
+  color: #202124;
+  font-weight: 700;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 22px;
 }
@@ -208,14 +237,6 @@ h2 {
   font-size: 17px;
   font-weight: 700;
   line-height: 1.45;
-  color: #202124;
-}
-
-.publication-venue {
-  margin: 0 0 8px;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.5;
   color: #202124;
 }
 
@@ -319,7 +340,7 @@ h2 {
   .profile-header {
     grid-template-columns: minmax(0, 1fr);
     gap: 22px;
-    padding: 28px 20px 22px;
+    padding: 24px 20px 22px;
   }
 
   .profile-photo-cell {
